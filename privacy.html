@@ -1,0 +1,93 @@
+<!doctype html>
+<!-- Range Book privacy policy. Plain HTML like index.html: no tracking, no cookies, nothing loaded from other sites. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy · Range Book</title>
+<meta name="description" content="How Range Book and the Range Book iPhone app handle your data: it stays on your own Range Book server.">
+<meta name="theme-color" content="#e2dccf" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111513" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-700.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:100 700;font-display:swap;src:url(fonts/ibm-plex-sans.woff2) format("woff2")}
+:root{--bg:#e2dccf;--surface:#fff;--fg:#1b201c;--muted:#5b645d;--line:#d3d8d0;--accent:#0e5a61;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111513;--surface:#1a1f1c;--fg:#e4e9e3;--muted:#97a299;--line:#2d3530;--accent:#5ec3cb;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111513;--surface:#1a1f1c;--fg:#e4e9e3;--muted:#97a299;--line:#2d3530;--accent:#5ec3cb;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:8px;font:700 22px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.06em;color:var(--accent);text-decoration:none}
+.logo svg{width:22px;height:22px}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;font-weight:700;text-transform:uppercase;line-height:1.05}
+h1{font-size:clamp(36px,7vw,52px);margin:40px 0 6px}
+h2{font-size:26px;margin:36px 0 8px;color:var(--accent)}
+.date{color:var(--muted);margin:0 0 20px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:20px 0}
+.box p{margin:0}
+ul{padding-left:22px}
+li{margin-bottom:8px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/></svg>RANGE BOOK</a>
+    <a href="./">Home →</a>
+  </header>
+
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="date">Last updated November 21, 2026</p>
+
+    <div class="box"><p><b>The short version:</b> your Range Book data lives on a Range Book server that you (or your club) run. We don't run that server, we can't see what's on it, and the app sends us nothing. No ads, no tracking, no analytics.</p></div>
+
+    <p>This policy covers the Range Book iPhone and iPad app ("Range Book: Shooting Log"), the Range Book server software, and this website. "We" means the people who make Range Book.</p>
+
+    <h2>Where your data goes</h2>
+    <p>Range Book is self-hosted. When you open the app you enter the address of a Range Book server, and everything you put into Range Book (guns, ammo, loads, range trips, chronograph velocities, target photos, notes and your account) is saved on that server. Whoever runs the server is in charge of that data. If it's your own server, that's you.</p>
+    <p>The app also keeps a copy of Range Book on your phone so it works with no signal. That copy stays on your device.</p>
+
+    <h2>What we collect</h2>
+    <p>Nothing. The app has no analytics, advertising or tracking code, and it doesn't send your data to us. We don't sell or share data, because we don't have any.</p>
+    <p>If you turn on "Share with App Developers" in your iPhone's settings, Apple may send us anonymous crash reports. Those come from Apple, not from Range Book, and you can turn them off at any time in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</p>
+
+    <h2>Location</h2>
+    <p>If you allow it, Range Book uses your location to fill in the weather and elevation at the range. Your phone sends the coordinates directly to <a href="https://open-meteo.com/">Open-Meteo</a>, a free weather service, and gets the weather back. We never receive your location. If you search for a range by name, the name you type is sent to Open-Meteo and <a href="https://nominatim.openstreetmap.org/">OpenStreetMap</a> to find it. You can say no to location and type the weather in yourself.</p>
+
+    <h2>Bluetooth, camera and Wi-Fi</h2>
+    <ul>
+      <li><b>Bluetooth</b> is used only to connect to your chronograph (such as an Athlon Rangecraft) and read each shot's velocity.</li>
+      <li><b>Camera and photos</b> are used only when you take or pick a target photo. The photo is saved to your Range Book server.</li>
+      <li><b>Wi-Fi to a spotting-scope camera</b> (such as a Longshot) is used only to show its picture in Live target. That connection stays between your phone and the camera.</li>
+    </ul>
+
+    <h2>The guest demo</h2>
+    <p>The demo server at demo.rangebook.org lets you try Range Book as a guest. Nothing a guest enters is saved: it's kept in your browser or app until you leave.</p>
+
+    <h2>This website</h2>
+    <p>rangebook.org is a plain web page hosted by GitHub Pages. It has no cookies, no analytics and loads nothing from other sites. GitHub may keep standard server logs (such as IP addresses) for security; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+    <h2>Children</h2>
+    <p>Range Book is meant for adult shooters and isn't directed at children under 13.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, we'll update this page and the date at the top.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Email <a href="mailto:hello@rangebook.org">hello@rangebook.org</a>.</p>
+  </main>
+
+  <footer>
+    <span>Range Book is free software under the GNU AGPL-3.0.</span>
+    <span><a href="./">rangebook.org</a> · <a href="https://github.com/saoneill01-a11y/rangebook">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
