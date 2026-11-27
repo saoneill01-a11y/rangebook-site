@@ -84,6 +84,13 @@ h1 em{font-style:normal;color:var(--accent)}
 .illo .stoptxt{fill:#fff;font:700 26px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.1em;text-anchor:middle}
 .pair{display:flex;gap:14px;justify-content:center}
 .pair img{width:46%;max-width:250px;border-radius:18px;border:1px solid var(--line)}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.photos img:first-child{grid-column:1/-1}
+#blipr{align-items:start}
+.photos img{width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 36px var(--shadow)}
+.soon{border:1px dashed var(--accent);border-radius:10px;padding:14px 16px;margin:16px 0 0;color:var(--muted)}
+.soon b{color:var(--fg)}
+.btn.off{opacity:.65;cursor:default}
 
 .band{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 10px;text-align:center;margin:8px 0 40px}
 .band div{flex:1 0 92px;max-width:160px}
@@ -256,7 +263,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
         <h2>The Range Book app</h2>
         <p><b>Range Book: Shooting Log</b> on the App Store opens your own Range Book server, the same as the web app, and adds what a web page on an iPhone or iPad can't do.</p>
         <ul class="ticks">
-          <li><b>Bluetooth chronograph</b> without the Bluefy app: connect an Athlon Rangecraft and each velocity lands on the range trip as you shoot.</li>
+          <li><b>Bluetooth chronograph</b> without the Bluefy app: connect an Athlon Rangecraft (or <a href="#blipr">BLIPR</a>, coming soon) and each velocity lands on the range trip as you shoot.</li>
           <li><b>Longshot spotting-scope camera</b> in Live target, over the camera's own Wi-Fi.</li>
           <li><b>Opens with no signal</b> at the range, and sends what you did once your server answers again.</li>
           <li><b>Your data stays on your server.</b> No ads, no tracking, no account with us.</li>
@@ -265,6 +272,28 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
         <p class="small">It needs a Range Book server: your own, or try it on the demo (demo.rangebook.org, then <b>Try it as a guest</b>). The web app stays free; the app costs a few dollars to help pay for making it. Range Book isn't made by, affiliated with, or endorsed by Apple, Athlon Optics or Longshot.</p>
       </div>
       <img class="illo" src="screenshots/app-iphone.jpg" width="349" height="760" alt="The Range Book app on an iPhone: shot groups matched to each velocity on a range trip" style="max-width:260px;border-radius:24px;filter:none;box-shadow:0 20px 50px var(--shadow)">
+    </section>
+
+    <section class="row" id="blipr">
+      <div class="text">
+        <div class="kicker">BLIPR · Coming soon</div>
+        <h2>Build your own radar chronograph</h2>
+        <p><b>BLIPR</b> (Ballistic Launch Inspection Portable Radar) is a 24 GHz Doppler radar chronograph you build yourself. It sits on the bench beside your rifle, measures each shot's muzzle velocity and sends it to Range Book over Bluetooth. Nothing goes downrange.</p>
+        <ul class="ticks">
+          <li><b>Every shot on your range trip.</b> Use the <a href="#app">Range Book app</a> on your iPhone or iPad and each velocity lands on the trip as you shoot, with the string's average, SD and extreme spread. Bluefy on iPhone, or Chrome on Android and computers, works too.</li>
+          <li><b>Sets itself up on the bench.</b> At power-up it helps you level it and notes the heading. Its optional sensor pod records temperature, humidity and air pressure for the trip. Then the screen goes dark and BLIPR listens for shots.</li>
+          <li><b>Settings and updates from Range Book:</b> speed window, how long each shot shows on the screen, and new firmware over Bluetooth.</li>
+          <li><b>Made to build at home:</b> a through-hole circuit board you solder yourself, a 3D-printed case, a Teensy 4.1 and an ESP32-C3, an RFbeam K-LC5 radar module and one 18650 battery.</li>
+          <li><b>Tested at the range:</b> in its first live shooting on .22 LR it read 9 of 10 shots. Testing on centerfire rifles comes next.</li>
+        </ul>
+        <div class="soon"><b>The GitHub project is coming soon,</b> with the circuit board files, case files, firmware, parts list, a step-by-step build guide and an assembly video. Want to know when it's out? Email <a href="mailto:hello@rangebook.org?subject=BLIPR">hello@rangebook.org</a>.</div>
+        <div class="btns" style="margin-top:16px"><span class="btn off" aria-disabled="true">BLIPR on GitHub: coming soon</span></div>
+      </div>
+      <div class="photos">
+        <img src="screenshots/blipr-front.jpg" width="1024" height="768" loading="lazy" alt="BLIPR on a small tripod: a grey 3D-printed case with a white lid, a small screen window, BLIPR lettering and a vented sensor pod on top">
+        <img src="screenshots/blipr-radar-side.jpg" width="1024" height="768" loading="lazy" alt="BLIPR from the other side, showing the sensor pod's vents and a window in the case wall">
+        <img src="screenshots/blipr-inside.jpg" width="1004" height="738" loading="lazy" alt="BLIPR with the lid off: the green circuit board with the Teensy 4.1 and ESP32-C3, an 18650 battery, and the screen wired to the lid">
+      </div>
     </section>
 
     <div class="safety"><b>Safety first.</b> Range Book is a notebook and a calculator, not a load manual. Always work from a current published load manual.</div>
