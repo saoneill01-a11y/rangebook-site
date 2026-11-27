@@ -56,6 +56,16 @@ h1 em{font-style:normal;color:var(--accent)}
 .facts li::before{content:"✓ ";color:var(--accent);font-weight:700}
 .shot{width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 20px 50px var(--shadow)}
 
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 48px}
+.way{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:flex;flex-direction:column}
+.way.soonc{border:1px dashed var(--accent)}
+.way h3{font:700 24px "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;margin:4px 0 6px}
+.way p{color:var(--muted);margin:0 0 14px;font-size:15px}
+.way .go{margin-top:auto;display:flex;gap:14px;flex-wrap:wrap;font-weight:600;font-size:15px}
+.way .go a{text-decoration:none}
+.way .go a:hover{text-decoration:underline}
+.way img{width:100%;aspect-ratio:3/1;object-fit:cover;object-position:center 40%;border-radius:8px;margin:2px 0 10px;border:1px solid var(--line)}
+
 .row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:48px 0;border-top:1px solid var(--line)}
 .row.flip .text{order:2}
 .kicker{font:500 14px "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
@@ -114,6 +124,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
   .hero{padding:36px 0}
   .row.flip .text{order:0}
   .facts{grid-template-columns:1fr}
+  .ways{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -145,6 +156,28 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
         </ul>
       </div>
       <img class="shot" src="screenshots/shooting-desktop.png" width="1600" height="1025" alt="The Shooting page: a bullet path chart with several zeros, in the dark theme">
+    </div>
+
+    <div class="ways">
+      <div class="way">
+        <div class="kicker">Free</div>
+        <h3>Run it yourself</h3>
+        <p>On Unraid, a NAS, a Raspberry Pi or any computer with Docker. Your data stays on your server.</p>
+        <div class="go"><a href="https://github.com/saoneill01-a11y/rangebook#install">Install steps →</a><a href="#install">More</a></div>
+      </div>
+      <div class="way soonc">
+        <div class="kicker">Coming soon</div>
+        <h3>Hosted Range Book</h3>
+        <p>Don't want to run a server? Sign up and use Range Book for a small fee, with nothing to install.</p>
+        <div class="go"><a href="mailto:hello@rangebook.org?subject=Hosted%20Range%20Book">Tell me when it opens →</a></div>
+      </div>
+      <div class="way">
+        <div class="kicker">New · BLIPR</div>
+        <h3>Build a radar chronograph</h3>
+        <img src="screenshots/blipr-front.jpg" width="1024" height="768" alt="BLIPR, a small grey and white radar chronograph on a tripod">
+        <p>A do-it-yourself 24 GHz radar that sends every shot's velocity to Range Book.</p>
+        <div class="go"><a href="https://youtu.be/nRWELvyEKN8">Watch the build →</a><a href="#blipr">More</a></div>
+      </div>
     </div>
 
     <section class="row">
