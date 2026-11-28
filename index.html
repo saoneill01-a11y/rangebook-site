@@ -97,6 +97,9 @@ h1 em{font-style:normal;color:var(--accent)}
 .photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .photos img:first-child{grid-column:1/-1}
 #blipr{align-items:start}
+.result{margin:8px 0 40px;text-align:center}
+.result img{width:100%;max-width:900px;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 36px var(--shadow)}
+.result figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .photos img{width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 36px var(--shadow)}
 .soon{border:1px dashed var(--accent);border-radius:10px;padding:14px 16px;margin:16px 0 0;color:var(--muted)}
 .soon b{color:var(--fg)}
@@ -318,7 +321,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
           <li><b>Sets itself up on the bench.</b> At power-up it helps you level it and notes the heading. Its optional sensor pod records temperature, humidity and air pressure for the trip. Then the screen goes dark and BLIPR listens for shots.</li>
           <li><b>Settings and updates from Range Book:</b> speed window, how long each shot shows on the screen, and new firmware over Bluetooth.</li>
           <li><b>Made to build at home:</b> a through-hole circuit board you solder yourself, a 3D-printed case, a Teensy 4.1 and an ESP32-C3, an RFbeam K-LC5 radar module and one 18650 battery.</li>
-          <li><b>Tested at the range:</b> in its first live shooting on .22 LR it read 9 of 10 shots. Testing on centerfire rifles comes next.</li>
+          <li><b>Tested at the range:</b> in its first live shooting on .22 LR it read 9 of 10 shots. Beside an Athlon radar chronograph on the same 20 shots of .38 Special it read 19, matching the Athlon to within 0.3 fps overall (<a href="#blipr-results">results below</a>). Supersonic rifle ammo comes next.</li>
         </ul>
         <div class="soon"><b>Everything is on <a href="https://github.com/saoneill01-a11y/rangebook-blipr">GitHub</a>:</b> the circuit board files, case files, firmware, parts list and a step-by-step build guide, with the <a href="https://youtu.be/nRWELvyEKN8">assembly video</a> on YouTube. The case is also on <a href="https://makerworld.com/en/models/3697742-blipr-doppler-radar-chronograph#profileId-4248561">MakerWorld</a>, ready to print. Questions? Email <a href="mailto:hello@rangebook.org?subject=BLIPR">hello@rangebook.org</a>.</div>
         <div class="btns" style="margin-top:16px"><a class="btn primary" href="https://youtu.be/nRWELvyEKN8">Watch the build video</a><a class="btn" href="https://github.com/saoneill01-a11y/rangebook-blipr">BLIPR on GitHub</a><a class="btn" href="https://makerworld.com/en/models/3697742-blipr-doppler-radar-chronograph#profileId-4248561">Case on MakerWorld</a></div>
@@ -329,6 +332,11 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
         <img src="screenshots/blipr-inside.jpg" width="1004" height="738" loading="lazy" alt="BLIPR with the lid off: the green circuit board with the Teensy 4.1 and ESP32-C3, an 18650 battery, and the screen wired to the lid">
       </div>
     </section>
+
+    <figure class="result" id="blipr-results">
+      <a href="screenshots/blipr-vs-athlon.png"><img src="screenshots/blipr-vs-athlon.png" width="1800" height="1260" loading="lazy" alt="Bar chart: BLIPR and an Athlon radar chronograph on the same 20 shots of .38 Special 158 gr handloads from a lever-action rifle. BLIPR read 19 of 20 (one seen but held back as unsure), +0.3 fps overall versus the Athlon, a typical gap of 4.1 fps (0.4%) on any one shot, and no false readings in the second string. String 1: Athlon 1002.0 average, BLIPR 999.0. String 2: Athlon 965.7, BLIPR 969.1."></a>
+      <figcaption>BLIPR beside an Athlon on the same shots, Nov 27, 2026. The wide spread is the handloads, not the chronographs.</figcaption>
+    </figure>
 
     <div class="safety"><b>Safety first.</b> Range Book is a notebook and a calculator, not a load manual. Always work from a current published load manual.</div>
 
