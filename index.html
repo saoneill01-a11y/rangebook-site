@@ -101,6 +101,32 @@ h1 em{font-style:normal;color:var(--accent)}
 .result img{width:100%;max-width:900px;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 36px var(--shadow)}
 .result figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .photos img{width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 14px 36px var(--shadow)}
+.bres{padding:8px 0 24px}
+.bres h2{font-size:38px;line-height:1.05;margin:6px 0 10px}
+.bres .lead{color:var(--muted);max-width:760px;margin:0 0 20px}
+.bgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:start}
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.rtable{width:100%;border-collapse:collapse;font-size:15px}
+.rtable th{text-align:left;font-size:13px;font-weight:600;color:var(--muted);padding:12px 14px;border-bottom:1px solid var(--line)}
+.rtable td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.rtable tr:last-child td{border-bottom:0}
+.rtable td span{display:block;font-size:13px;color:var(--muted)}
+.rtable td.ok{color:var(--accent);font-weight:600;white-space:nowrap}
+.rtable tr.no td{color:var(--muted)}
+.setup{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.setup h3{font:700 24px "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;margin:0 0 8px}
+.diag{width:100%;height:auto;display:block;margin:0 0 6px}
+.diag .gun{fill:var(--muted)}
+.diag .path{stroke:var(--fg);stroke-width:2;stroke-dasharray:7 5}
+.diag .tick,.diag .dim{stroke:var(--muted);stroke-width:1.5}
+.diag .beam{fill:var(--accent);opacity:.16}
+.diag .ray{stroke:var(--accent);stroke-width:1.5;stroke-dasharray:4 4}
+.diag .hit{fill:var(--accent)}
+.diag .box{fill:var(--accent);stroke:var(--accent)}
+.diag .bx{fill:var(--accent-fg);font:700 12px "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.06em;text-anchor:middle}
+.diag .t{fill:var(--fg);font:600 13px "IBM Plex Sans",sans-serif}
+.diag .m{fill:var(--muted);font:500 12px "IBM Plex Sans",sans-serif}
+.diag .mid{text-anchor:middle}.diag .end{text-anchor:end}
 .soon{border:1px dashed var(--accent);border-radius:10px;padding:14px 16px;margin:16px 0 0;color:var(--muted)}
 .soon b{color:var(--fg)}
 .btn.off{opacity:.65;cursor:default}
@@ -126,6 +152,9 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
   .hero,.row{grid-template-columns:1fr;gap:24px}
   .hero{padding:36px 0}
   .row.flip .text{order:0}
+  .bgrid{grid-template-columns:1fr}
+  .rtable{font-size:14px}.rtable th{padding:10px 8px;font-size:12px}.rtable td{padding:10px 8px}.rtable td span{font-size:12px}
+  .rtable th:first-child,.rtable td:first-child{padding-left:12px}
   .facts{grid-template-columns:1fr}
   .ways{grid-template-columns:1fr}
 }
@@ -224,6 +253,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
           <li><b>Your reticle over the target,</b> drawn to scale with the hold for that distance, so you can see where the crosshair sat.</li>
           <li><b>Watch or control it from an iPad</b> at the bench while the phone stays on the scope. Or start it on the iPad and use the phone as its camera.</li>
           <li><b>Shot by shot in a ladder:</b> each hole is matched to its chronograph velocity, so you can see whether faster shots hit higher.</li>
+          <li><b>Velocities as you shoot:</b> a list under the target with the average, SD and extreme spread, from one chronograph or two, saved with the target. <b>Keep shooting</b> reopens a saved target to add more.</li>
           <li><b>Print the targets from the app</b> (Letter and 11 × 17), or tap the corners of any other paper target.</li>
           <li><b>A Longshot camera on your scope,</b> with the <a href="#app">Range Book app</a> for iPhone and iPad: it joins the camera's Wi-Fi for you and marks each hole as it lands.</li>
         </ul>
@@ -322,7 +352,8 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
           <li><b>Sets itself up on the bench.</b> At power-up it helps you level it and notes the heading. Its optional sensor pod records temperature, humidity and air pressure for the trip. Then the screen goes dark and BLIPR listens for shots.</li>
           <li><b>Settings and updates from Range Book:</b> speed window, how long each shot shows on the screen, and new firmware over Bluetooth.</li>
           <li><b>Made to build at home:</b> a through-hole circuit board you solder yourself, a 3D-printed case, a Teensy 4.1 and an ESP32-C3, an RFbeam K-LC5 radar module and one 18650 battery.</li>
-          <li><b>Tested at the range:</b> in its first live shooting on .22 LR it read 9 of 10 shots. Beside an Athlon radar chronograph on the same 20 shots of .38 Special it read 19, matching the Athlon to within 0.3 fps overall (<a href="#blipr-results">results below</a>). Supersonic rifle ammo comes next.</li>
+          <li><b>Tested at the range</b> beside an Athlon Rangecraft on the same shots: supersonic rifles such as .308 and subsonic 300 Blackout now read reliably, along with .38 Special and .22 LR (<a href="#blipr-results">results and setup below</a>). 5.56 and .223 don't read yet.</li>
+          <li><b>Two chronographs at once:</b> connect BLIPR and an Athlon and each shot shows both readings and the difference between them.</li>
         </ul>
         <div class="soon"><b>Everything is on <a href="https://github.com/saoneill01-a11y/rangebook-blipr">GitHub</a>:</b> the circuit board files, case files, firmware, parts list and a step-by-step build guide, with the <a href="https://youtu.be/nRWELvyEKN8">assembly video</a> on YouTube. The case is also on <a href="https://makerworld.com/en/models/3697742-blipr-doppler-radar-chronograph#profileId-4248561">MakerWorld</a>, ready to print. Questions? Email <a href="mailto:hello@rangebook.org?subject=BLIPR">hello@rangebook.org</a>.</div>
         <div class="btns" style="margin-top:16px"><a class="btn primary" href="https://youtu.be/nRWELvyEKN8">Watch the build video</a><a class="btn" href="https://github.com/saoneill01-a11y/rangebook-blipr">BLIPR on GitHub</a><a class="btn" href="https://makerworld.com/en/models/3697742-blipr-doppler-radar-chronograph#profileId-4248561">Case on MakerWorld</a></div>
@@ -334,7 +365,54 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
       </div>
     </section>
 
-    <figure class="result" id="blipr-results">
+    <section class="bres" id="blipr-results">
+      <div class="kicker">BLIPR · Range results</div>
+      <h2>Beside an Athlon, shot for shot</h2>
+      <p class="lead">Every shot below was read by BLIPR and an Athlon Rangecraft at the same time. "Shot to shot" is how much the gap between the two moved from one shot to the next (the SD of the difference).</p>
+      <div class="bgrid">
+        <div class="tablewrap">
+          <table class="rtable">
+            <thead><tr><th>Ammo</th><th>Speed</th><th>Shots read</th><th>BLIPR vs Athlon</th></tr></thead>
+            <tbody>
+              <tr><td><b>.308 Win</b><span>Dec 6</span></td><td>~2,770 fps</td><td class="ok">5 of 5</td><td>+6.5 fps average<span>about 1 fps shot to shot</span></td></tr>
+              <tr><td><b>300 Blackout</b> subsonic<span>Dec 6</span></td><td>~950–1,030 fps</td><td class="ok">10 of 10</td><td>−2.6 fps average<span>about 4 fps shot to shot</span></td></tr>
+              <tr><td><b>.38 Special</b> from a lever-action rifle<span>Nov 27</span></td><td>~965–1,000 fps</td><td class="ok">19 of 20</td><td>+0.3 fps overall<span><a href="#blipr-chart">see the chart</a></span></td></tr>
+              <tr><td><b>.22 LR</b> subsonic<span>Nov 26</span></td><td>subsonic</td><td class="ok">9 of 10</td><td>no Athlon that day</td></tr>
+              <tr class="no"><td><b>5.56 / .223</b><span>Dec 6</span></td><td>~2,990 fps</td><td>not yet</td><td>no echo seen yet; being worked on</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="setup">
+          <h3>Setting it up for a rifle</h3>
+          <svg class="diag" viewBox="0 0 520 210" role="img" aria-label="Top view, not to scale: BLIPR sits 12 inches behind the muzzle and 7.5 inches to the side of the bore, angled about 6 degrees toward it, so its beam crosses the bullet's path about 5 feet downrange">
+            <rect x="20" y="64" width="150" height="12" rx="3" class="gun"/>
+            <text x="30" y="56" class="m">rifle</text>
+            <line x1="170" y1="70" x2="510" y2="70" class="path"/>
+            <text x="505" y="58" class="m end">bullet's path</text>
+            <line x1="170" y1="40" x2="170" y2="80" class="tick"/>
+            <text x="174" y="36" class="m">muzzle</text>
+            <path d="M140 103 L470 52 L470 84 Z" class="beam"/>
+            <line x1="140" y1="103" x2="470" y2="66" class="ray"/>
+            <circle cx="404" cy="70" r="6" class="hit"/>
+            <text x="404" y="44" class="t mid">crosses ~5 ft out</text>
+            <g transform="rotate(-6.5 122 104)"><rect x="102" y="92" width="40" height="24" rx="4" class="box"/><text x="122" y="108" class="bx">BLIPR</text></g>
+            <line x1="122" y1="150" x2="170" y2="150" class="dim"/><line x1="122" y1="143" x2="122" y2="157" class="dim"/><line x1="170" y1="143" x2="170" y2="157" class="dim"/>
+            <text x="146" y="172" class="t mid">12 in behind</text>
+            <line x1="70" y1="70" x2="70" y2="104" class="dim"/><line x1="63" y1="70" x2="77" y2="70" class="dim"/><line x1="63" y1="104" x2="77" y2="104" class="dim"/>
+            <text x="62" y="92" class="t end">7.5 in</text>
+            <text x="230" y="128" class="t">angled ~6° in</text>
+            <text x="20" y="200" class="m">Top view, not to scale. Keep it level with the bore.</text>
+          </svg>
+          <ul class="ticks">
+            <li><b>Level with the bore.</b> With BLIPR 4 in below the bore, about half the .308 shots weren't seen.</li>
+            <li><b>Angle it a few degrees toward the muzzle</b> (about 6°), so the beam crosses the bullet's path about 5 ft out. Parallel to the barrel, the .308 readings spread from +3 to +14 fps against the Athlon.</li>
+            <li><b>Measure the side distance from the radar's centre</b> to the bore, not from the case. The radar sits about 1.5 in below the case's top edge.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <figure class="result" id="blipr-chart">
       <a href="screenshots/blipr-vs-athlon.png"><img src="screenshots/blipr-vs-athlon.png" width="1800" height="1260" loading="lazy" alt="Bar chart: BLIPR and an Athlon radar chronograph on the same 20 shots of .38 Special 158 gr handloads from a lever-action rifle. BLIPR read 19 of 20 (one seen but held back as unsure), +0.3 fps overall versus the Athlon, a typical gap of 4.1 fps (0.4%) on any one shot, and no false readings in the second string. String 1: Athlon 1002.0 average, BLIPR 999.0. String 2: Athlon 965.7, BLIPR 969.1."></a>
       <figcaption>BLIPR beside an Athlon on the same shots, Nov 27, 2026. The wide spread is the handloads, not the chronographs.</figcaption>
     </figure>
